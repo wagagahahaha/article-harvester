@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Note: Two third-party open-source projects are downloaded at runtime by
-install.py and are not distributed with this repository. They retain their own
-licenses (CC BY-NC-SA 4.0 non-commercial, and MIT respectively); please refer
-to the upstream repositories for details.
