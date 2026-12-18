@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PY="$DIR/harvester/.venv/bin/python"
+[ -x "$PY" ] || PY=python3
+exec "$PY" -X utf8 "$DIR/harvest.py" "$@"

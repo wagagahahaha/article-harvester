@@ -1,0 +1,17 @@
+# venv / 缓存
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 运行时下载的上游项目（保留各自许可证，不随本仓库分发）
+harvester/upstream/
+
+# 采集输出与本地技能目录
+harvester/output/
+.workbuddy/
+
+# 其他
+.DS_Store
+Thumbs.db
+*.log
